@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= APP ================= -->
+    <string name="app_name">Manajemen Toko Bunga</string>
+
+    <!-- ================= LOGIN ================= -->
+    <string name="login_title">Login Admin</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="login_failed">Email atau password salah</string>
+    <string name="login_success">Login berhasil</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Apakah Anda yakin ingin logout?</string>
+
+    <!-- ================= HOME / BUNGA ================= -->
+    <string name="bunga_list_title">Daftar Bunga</string>
+    <string name="nama_bunga">Nama Bunga</string>
+    <string name="kategori">Kategori</string>
+    <string name="harga">Harga</string>
+    <string name="stok">Stok</string>
+    <string name="data_kosong">Data bunga belum tersedia</string>
+
+    <!-- ================= ENTRY ================= -->
+    <string name="tambah_bunga">Tambah Bunga</string>
+    <string name="stok_awal">Stok Awal</string>
+    <string name="foto_bunga">Foto Bunga</string>
+    <string name="input_tidak_valid">Input tidak valid</string>
+    <string name="simpan_berhasil">Data berhasil disimpan</string>
+
+    <!-- ================= DETAIL ================= -->
+    <string name="detail_bunga">Detail Bunga</string>
+    <string name="edit_bunga">Edit Bunga</string>
+    <string name="hapus_bunga">Hapus Bunga</string>
+    <string name="hapus_konfirmasi">Yakin ingin menghapus data bunga?</string>
+    <string name="hapus_berhasil">Data berhasil dihapus</string>
+
+    <!-- ================= STOK ================= -->
+    <string name="btn_tambah">Tambah</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_kurang">Kurangi</string>
+    <string name="jumlah_stok">Jumlah Stok</string>
+    <string name="stok_tidak_cukup">Stok tidak mencukupi</string>
+    <string name="stok_update_berhasil">Stok berhasil diperbarui</string>
+
+    <!-- ================= LAPORAN ================= -->
+    <string name="laporan_title">Laporan Stok Bulanan</string>
+    <string name="total_masuk">Total Stok Masuk</string>
+    <string name="total_keluar">Total Stok Keluar</string>
+    <string name="stok_akhir">Stok Akhir Periode</string>
+    <string name="laporan_tidak_ada">Data laporan tidak tersedia</string>
+
+    <!-- ================= GENERAL ================= -->
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_kembali">Kembali</string>
+    <string name="loading">Memuat data...</string>
+    <string name="error_umum">Terjadi kesalahan, silakan coba lagi</string>
+
+</resources>
